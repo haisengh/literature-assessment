@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litvista"
+version = "0.1.0"
+description = "Computational Narratology Engine: Narrative Tension Topology Analysis powered by Claude"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.6.0",
+    "networkx>=3.3",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "matplotlib>=3.8.0",
+    "click>=8.1.0",
+    "rich>=13.7.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+litvista = "litvista.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["litvista*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

@@ -1,0 +1,51 @@
+The Last Signal
+
+Dr. Elena Vasquez stared at the transmission log. Three years of silence, and now this. She leaned closer to the screen, her coffee going cold beside her keyboard.
+
+"Marcus," she called across the lab. "Come look at this."
+
+Her colleague appeared in the doorway, still holding his lunch. "What is it?"
+
+"The signal from Station Nine. It's back." Her voice was steady, but her hands were not.
+
+Marcus set down his food and crossed the room in three quick strides. He read the data over her shoulder. A long silence fell between them.
+
+"That's impossible," he finally said. "Station Nine has been dark since the accident."
+
+Elena pulled up the incident report on her second monitor. Fourteen months ago, an explosion had destroyed the outpost. They had buried seven colleagues. The search teams had found nothing.
+
+"Apparently not," she said.
+
+The signal was simple—a repeating pattern of primes. It was the emergency beacon protocol they had designed themselves, back when the program was young and full of hope. Only someone who had been at the founding meeting would know that code.
+
+Elena's mind went to the faces she hadn't allowed herself to think about: Yuki, whose laugh could fill a room. Samuel, who had memorized every star chart by hand. And James, who had taught her the protocol himself.
+
+She reached for the console. Marcus caught her wrist.
+
+"We have to report this," he said.
+
+"I know." She did not pull away. "But I'm going to answer first."
+
+She typed the response code. The cursor blinked in the silence of the room. Then she pressed send.
+
+They waited. The ventilation hummed. Outside, the wind moved through the pines.
+
+Forty seconds later, the reply came. Not primes this time. Words.
+
+*Found shelter. Seven survivors. Cannot transmit location. They are watching.*
+
+Elena read the message three times. The room felt very small.
+
+"We need to go dark," Marcus said. His voice had changed. "If someone's monitoring their signal—"
+
+"They're already monitoring ours." She began typing the shutdown sequence. "We have maybe two minutes."
+
+She copied the message to an encrypted drive and pulled it free. The station's transmitters went silent one by one.
+
+In the sudden quiet, Marcus asked the question she had been asking herself since the first signal appeared.
+
+"How do we get them out if we can't talk to them?"
+
+Elena slipped the drive into her jacket pocket. She thought of James, somewhere in the dark, counting on the protocol they had built together.
+
+"The same way we always planned," she said. "We go ourselves."
